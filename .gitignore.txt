@@ -1,0 +1,2 @@
+# Ignore Excel data files
+data/all_dat2.xlsx
